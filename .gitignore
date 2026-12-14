@@ -1,0 +1,28 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# pytest
+.pytest_cache/
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+
+# 测试输出 / 临时文件
+tests/output/
+tmp/
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+.trae/
